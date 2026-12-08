@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+python tools/test.py --data_root "${DATA_ROOT:?Set DATA_ROOT}" --checkpoint "${CHECKPOINT:?Set CHECKPOINT}" --true_snr "${TRUE_SNR:-20}" --estimated_snr "${ESTIMATED_SNR:-20}" --tmc3 "${TMC3:?Set TMC3}" "$@"

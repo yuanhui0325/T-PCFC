@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+python tools/train.py --config configs/phase1.yaml --data_root "${DATA_ROOT:?Set DATA_ROOT}" --output output/phase1 "$@"

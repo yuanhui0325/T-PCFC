@@ -1,0 +1,17 @@
+phase: 3
+detector_config: configs/virconv_l.yaml
+epochs: 5
+learning_rate: 1.0e-07
+weight_decay: 0.01
+schedule: onecycle
+max_learning_rate: 1.0e-06
+snr_min: 0.0
+snr_max: 20.0
+estimated_snr_offset: 0.0
+batch_size: 1
+gradient_clip: 10.0
+div_factor: 10.0
+pct_start: 0.4
+moms:
+- 0.95
+- 0.85

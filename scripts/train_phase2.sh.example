@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+python tools/train.py --config configs/phase2.yaml --feature_root "${FEATURE_ROOT:?Set FEATURE_ROOT}" --train_list "${TRAIN_LIST:?Set TRAIN_LIST}" --output output/phase2 "$@"

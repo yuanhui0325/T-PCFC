@@ -1,0 +1,8 @@
+numpy>=1.21,<1.24
+scipy>=1.7,<1.10
+easydict>=1.9
+PyYAML>=6
+numba>=0.53
+scikit-image
+prefetch-generator>=1.0
+pyldpc==0.7.9

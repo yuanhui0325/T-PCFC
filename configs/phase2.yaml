@@ -1,0 +1,13 @@
+phase: 2
+detector_config: configs/virconv_l.yaml
+epochs: 20
+learning_rate: 0.0001
+weight_decay: 1.0e-05
+schedule: fixed
+snr_min: 0.0
+snr_max: 20.0
+estimated_snr_offset: 0.0
+batch_size: 1
+gradient_clip: 10.0
+input_mode: cached_attributes
+max_points: 15000000
